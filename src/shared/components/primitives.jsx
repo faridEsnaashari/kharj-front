@@ -32,6 +32,7 @@ export const Control = ({
         open && 'is-open',
         className,
       )}
+      type={as === 'button' ? 'button' : undefined}
       onClick={as === 'div' ? focusInnerControl : undefined}
       {...rest}
     >
